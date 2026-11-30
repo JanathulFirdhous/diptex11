@@ -31,7 +31,7 @@ print the characters and its huffmancode.
 # EXP-11-Huffman Coding
 ```
 # Step 1: Get the input string
-input_string = "Janathul Firdhous A"  # Example input string
+input_string = "JANATHUL FIRDHOUS A"  # Example input string
 ```
 ```
 # Step 2: Calculate frequency of each character in the input string
@@ -105,7 +105,7 @@ for char, code in huffman_codes.items():
 ### Print the characters and its huffmancode
 
 
-<img width="359" height="425" alt="image" src="https://github.com/user-attachments/assets/14ce65bd-fe38-49d8-a0dd-f4ca531a8504" />
+<img width="359" height="431" alt="image" src="https://github.com/user-attachments/assets/454d369a-9876-483e-a7d2-6f2b4edc39ab" />
 
 
 
